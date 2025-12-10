@@ -1,0 +1,16 @@
+num_nodes: 5
+min_neighbors: 1
+max_neighbors: 3
+resources:
+n1: r1, r2
+n2: r3
+n3: r4
+n4: r5
+n5: r6
+edges:
+n1, n2
+n2, n3
+n3, n4
+n4, n5
+n5, n1
+
